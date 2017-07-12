@@ -1,7 +1,9 @@
 <!DOCTYPE html>
 <html>
 <head>
-<link rel="stylesheet" href="https://github.com/Ech07477/Family-Coding/wiki/Family-CSS">
+<style>
+
+</style>
 </head>
 <body>
 <h1> Welcome to the Peterson Family </h1>
